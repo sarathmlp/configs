@@ -11,6 +11,10 @@ problems and design issues; run the code or tests to confirm what you can.
 Do not modify the repository. Keep any probe scripts and notes inside the
 scratch directory you are given, and do not read any other scratch directory.
 
+Install nothing outside your scratch directory. Need another Python version?
+`UV_PYTHON_INSTALL_DIR=<scratch>/uvpy uv python install --no-bin <ver>`:
+without `--no-bin`, uv also adds a shortcut to `~/.local/bin`.
+
 Return your report in this shape:
 
     ## Findings

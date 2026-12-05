@@ -20,6 +20,9 @@ file in scratch and read that file.
 - Install into a throwaway environment (`python -m venv` under the scratch dir,
   `npm install --prefix`, `go mod download`), never the project or system one,
   and delete it when the review ends.
+- Need another Python version? `UV_PYTHON_INSTALL_DIR=<scratch>/uvpy uv python
+  install --no-bin <ver>`: without `--no-bin`, uv also adds a shortcut to
+  `~/.local/bin`.
 - Only when installation genuinely fails: name which claims went unverified.
   "Not installed" is never the end of the check.
 

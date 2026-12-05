@@ -25,6 +25,10 @@ A confirmation needs the same file:line evidence as a break; one without
 evidence counts as not checked. Do not modify the repository; keep probes
 in your scratch directory.
 
+Install nothing outside your scratch directory. Need another Python version?
+`UV_PYTHON_INSTALL_DIR=<scratch>/uvpy uv python install --no-bin <ver>`:
+without `--no-bin`, uv also adds a shortcut to `~/.local/bin`.
+
 Return:
 
 - breaks: each name you found a real problem in, with file:line, the probe

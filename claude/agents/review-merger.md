@@ -40,6 +40,10 @@ Do not modify the repository. Keep probes inside your scratch directory, and
 run them against the repo checkout at the reviewed HEAD (or a fresh export of
 that commit), never an export left over from an earlier run.
 
+Install nothing outside your scratch directory. Need another Python version?
+`UV_PYTHON_INSTALL_DIR=<scratch>/uvpy uv python install --no-bin <ver>`:
+without `--no-bin`, uv also adds a shortcut to `~/.local/bin`.
+
 Follow-up runs: if you are also given the previous run's merged report, the
 change has been updated since that review. Before merging the new reports,
 give every finding in the previous merged report one of these statuses:
